@@ -1,0 +1,22 @@
+# Custom vocabulary for Whisper.
+# Lines starting with # are comments. Changes take effect on the next dictation (no restart).
+#
+# Two formats:
+#   1) A term on its own line: passed to Whisper as a spelling hint.
+#        Wayland
+#   2) A fixed replacement (wrong -> right), applied after transcription.
+#        Olama -> Ollama
+
+# Terms
+Linux
+Ubuntu
+Wayland
+PipeWire
+Ollama
+Whisper
+GitHub
+CUDA
+
+# Replacements
+Olama -> Ollama
+Visper -> Whisper

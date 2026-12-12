@@ -1,0 +1,18 @@
+# Virtual environments & Python caches
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Personal configuration, glossary, and runtime logs
+config.json
+config.json.tmp
+glossary.txt
+daemon.log
+
+# Editor & OS artifacts
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*.bak
